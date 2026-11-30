@@ -24,11 +24,14 @@ add_library(ComputerScience STATIC
     src/programmers/150367.cpp
     src/ch01/towerOfHanoi.cpp
     src/programmers/12942.cpp
+    src/programmers/258705.cpp
+    src/programmers/76503.cpp
 )
 
 add_library(Abyss::CS ALIAS ComputerScience)
 
 target_include_directories(ComputerScience PUBLIC include)
 
-add_executable(AbyssCS src/main.cpp)
+add_executable(AbyssCS src/main.cpp
+    src/SWEA/1218.cpp)
 target_link_libraries(AbyssCS PRIVATE Abyss::CS)

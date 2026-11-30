@@ -4,9 +4,9 @@
 
 using namespace std;
 
-namespace pg::q12942 { int solution(vector<vector<int>> matrix_sizes); }
+namespace swea::q1218 { int solution(); }
 
 int main()
 {
-    cout << pg::q12942::solution({{5,3},{3,10},{10,6}});
+    cout << swea::q1218::solution();
 } 
