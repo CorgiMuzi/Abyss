@@ -92,3 +92,7 @@ CMakeUserPresets.json
 
 # User
 docs/*
+
+# Python
+__pycache__/
+*.pyc

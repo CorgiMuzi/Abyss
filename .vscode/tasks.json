@@ -18,6 +18,35 @@
                 "reveal": "always",
                 "panel": "shared"
             }
+        },
+        {
+            "type": "shell",
+            "label": "Python: run solution",
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/ComputerScience/python/run.py",
+                "${input:pyProblem}",
+                "${input:pyMode}"
+            ],
+            "problemMatcher": [],
+            "presentation":{
+                "clear": true,
+                "reveal": "always",
+                "panel": "shared"
+            }
+        }
+    ],
+    "inputs": [
+        {
+            "id": "pyProblem",
+            "type": "promptString",
+            "description": "문제 폴더 (ComputerScience/python 기준, 예: SWEA/1218)"
+        },
+        {
+            "id": "pyMode",
+            "type": "pickString",
+            "description": "테스트 모드",
+            "options": ["io", "func"]
         }
     ],
     "version": "2.0.0"
